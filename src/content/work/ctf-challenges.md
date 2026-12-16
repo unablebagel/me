@@ -1,9 +1,9 @@
 ---
 title: CTF Challenges
-summary: OSINT capture-the-flag challenges I've designed, where the flag is found through public records and open sources.
+summary: Capture-the-flag challenges I've designed, across OSINT, cryptography and image forensics.
 role: Challenge Author
 date: 2024-03-01
-tags: [OSINT, Capture the Flag, Challenge Design]
+tags: [OSINT, Cryptography, Capture the Flag, Challenge Design]
 featured: false
 draft: false
 ---
