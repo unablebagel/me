@@ -14,7 +14,7 @@ flagHash: a749f6cdc2fb89b4ec03aa9ce1395d2ffc2ebfa70a85d8511a67578f5bc2c211
 
 > Think you’ve got sharp eyes, or are you as blind as a mole?
 
-**Entry point given to players:** a hosted web game. No files are distributed.
+**Play it:** <https://whackamole-b8ah.onrender.com/>. No files are distributed.
 
 ## Hints
 
