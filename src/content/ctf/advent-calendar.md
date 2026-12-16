@@ -18,7 +18,7 @@ flagHash: fa37f12d3ffd18e6f22ad331230ef9185921f3cc704e21271aa476347ae881ae
 >
 > One does not simply wait for Christmas. Find a way to bypass the time-lock and unlock Door 24 before its rightful day arrives.
 
-**Entry point given to players:** a hosted web calendar. No files are distributed.
+**Open the calendar:** <https://advent-calendar-0ufb.onrender.com/>. No files are distributed.
 
 ## Hints
 
